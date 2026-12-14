@@ -2181,7 +2181,7 @@ footer .footer .widgets {
 
 footer .copyright {
     padding: 15px 0;
-    background: #565656;
+    background: #565656b5;
 }
 
 .about-txt img {
@@ -6050,4 +6050,8 @@ padding-left: 16px;
 .cpo-table-wrap {
     width: 75%;
 }
+}
+
+.copyright {
+    box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.15);
 }
